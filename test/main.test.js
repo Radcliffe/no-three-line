@@ -335,6 +335,8 @@ test("every bundled solution has a dated attribution summary", () => {
       }),
   );
   for (const size of Object.keys(context.solutions)) {
+    assert.match(context.attributions[size]?.date ?? "", /\S/, `missing app attribution for size ${size}`);
+    assert.match(documentedDates.get(size) ?? "", /\S/, `missing documented attribution for size ${size}`);
     assert.equal(
       context.attributions[size]?.date,
       documentedDates.get(size),

@@ -88,7 +88,9 @@ Confidence labels:
 | 68 | `rot4` | Thomas Prellberg | March 23, 2026 | Explicit |
 | 69 | `rct4` | Marijn Heule | June 21, 2026 | Explicit |
 | 70 | `rot4` | Marijn Heule | June 17, 2026 | Explicit |
+| 71 | `rct4` | Marijn Heule | August 17, 2026 | Explicit |
 | 72 | `rot4` | Marijn Heule | June 25, 2026 | Explicit |
+| 73 | `rct4` | Marijn Heule | August 19, 2026 | Explicit |
 | 74 | `rot4` | Thomas Prellberg | July 20, 2026 | Explicit |
 | 76 | `rot4` | Marijn Heule | August 10, 2026 | Explicit |
 | 78 | `rot4` | Thomas Prellberg | October 28, 2026 | Explicit |
@@ -96,6 +98,7 @@ Confidence labels:
 ## Primary sources
 
 - [Achim Flammenkamp, “The No-Three-in-Line Problem”](https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html) — historical references, format definition, and the 2025–2026 discovery chronology.
+- [Size 71 announcement](https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html#01) and [size 73 announcement](https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html#02) — Marijn Heule's discoveries on August 17 and August 19, 2026, respectively.
 - [Progress in generating configurations with n odd](https://wwwhomes.uni-bielefeld.de/achim/no3in/odd_results.html) — creation of `rct4` and the December 1996–January 1997 odd-grid chronology.
 - [New finished case studies since April 1996](https://wwwhomes.uni-bielefeld.de/achim/no3in/new_results.html) — dated even-grid searches and enumerations.
 - [1992 solution-count table](https://wwwhomes.uni-bielefeld.de/achim/no3in/table_old.txt) — evidence that older size/class combinations were already known.
